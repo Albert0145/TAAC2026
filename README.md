@@ -4,7 +4,7 @@ license: cc-by-nc-4.0
 
 # TAAC2026 Demo Dataset (1000 Samples)
 
-A sample dataset containing 1000 user-item interaction records for the TAAC2026 competition[algo.qq.com].
+A sample dataset containing 1000 user-item interaction records for the [TAAC2026 competition](https://algo.qq.com).
 
 ## Dataset Description
 
@@ -16,8 +16,8 @@ A sample dataset containing 1000 user-item interaction records for the TAAC2026 
 
 | Column | Type | Description |
 |---|---|---|
-| `item_id` | `int64` | Target item identifier. |
-| `item_feature` | `array[struct]` | Array of target item feature dicts. Each element has `feature_id`, `feature_value_type`, and value fields (`float_value`, `int_array`, `int_value`). |
+| `item_id` | `int64` | **Target item** identifier. |
+| `item_feature` | `array[struct]` | Array of **target item** feature dicts. Each element has `feature_id`, `feature_value_type`, and value fields (`float_value`, `int_array`, `int_value`). |
 | `label` | `array[struct]` | Array of label dicts. Each element contains `action_time` and `action_type`. |
 | `seq_feature` | `struct` | Sequence features dict with keys: `action_seq`, `content_seq`, `item_seq`. Each sub-key contains arrays of feature structs. |
 | `timestamp` | `int64` | Event timestamp. |
