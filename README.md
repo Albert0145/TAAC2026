@@ -30,7 +30,7 @@ A sample dataset containing 1000 user-item interaction records for the [TAAC2026
 
 The 120 columns fall into **6 categories**:
 
-| Category | Count | Arrow Type | Description |
+| Category | Count | Data Type | Description |
 |---|---|---|---|
 | **ID & Label** | 5 | `int64` / `int32` | Core identifiers, label, and timestamp |
 | **User Int Features** | 46 | `int64` / `list<int64>` | Integer-valued user features (scalar or array) |
